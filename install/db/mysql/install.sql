@@ -1,0 +1,6 @@
+CREATE TABLE IF NOT EXISTS vendor_currency (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    code VARCHAR(10) NOT NULL,
+    date DATETIME NOT NULL,
+    course FLOAT NOT NULL
+);
